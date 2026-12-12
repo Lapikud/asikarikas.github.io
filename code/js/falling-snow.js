@@ -26,12 +26,12 @@
   "use strict";
 
   const defaults = {
-    count: 80,          // how many snowflakes fall
+    count: 50,          // how many snowflakes fall
     color: "#ffffff",   // the snowflakes' color (circle and flake shapes)
     size: 22,           // each snowflake's size, in pixels
     shape: "flake",    // "circle", "flake", or "image"
     image: "",          // the image's URL when shape is "image"
-    speed: 1.25,           // 2 falls twice as fast, 0.5 half as fast
+    speed: 1,           // 2 falls twice as fast, 0.5 half as fast
     sway: 1,            // how far the snowflakes drift side to side (0 falls straight down)
     opacity: 0.6,       // how opaque the snowflakes are (with randomOpacity, the most opaque one gets)
     randomOpacity: true, // give each snowflake its own random transparency, or make them all match
@@ -196,7 +196,7 @@
       button.type = "button";
       button.className = "falling-snow-button";
       button.style.cssText = `position: ${pageWide ? "fixed" : "absolute"}; right: 12px; bottom: 12px; ` +
-        `z-index: ${settings.zIndex + 1}; font: 600 14px/1 system-ui, sans-serif; color: #1e2933; ` +
+        `z-index: ${settings.zIndex + 1}; font: 600 12px/1 system-ui, sans-serif; color: #1e2933; ` +
         "background: #ffffff; border: 2px solid #1e2933; border-radius: 8px; padding: 8px 12px; cursor: pointer;";
       button.addEventListener("click", toggle);
       host.appendChild(button);
