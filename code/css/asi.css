@@ -209,7 +209,7 @@ a {
 }
 
 .main-parent-inactive {
-    display: flex;
+    display: none;
 }
 
 .main-child {
@@ -233,6 +233,12 @@ a {
     flex: 0 0 auto;
     padding: 0% 7% 2% 7%;
     margin-top: auto;
+}
+
+.loppvoor_img{
+    position: relative;
+    z-index: 1001;
+    max-width: 100%;
 }
 
 @media screen and (max-width: 600px) {
@@ -356,9 +362,6 @@ a {
         margin-right: 16px;
         cursor: pointer;
     }
-}
-.main-parent-inactive {
-    display: none;
 }
 
 .supporter-img {
