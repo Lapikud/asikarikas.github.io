@@ -171,7 +171,8 @@
     let resetPosition = false;
     let animationID = null;
     let previousTime;
-    let enabled = true;
+    const snowStorageKey = "fallingSnowEnabled";
+    let enabled = localStorage.getItem(snowStorageKey) !== "false";
     let destroyed = false;
 
     const reduceMotionQuery = matchMedia("(prefers-reduced-motion: reduce)");
@@ -270,6 +271,7 @@
     function start() {
       if (!destroyed) {
         enabled = true;
+        localStorage.setItem(snowStorageKey, "true");
         updateAnimationState();
       }
     }
@@ -277,6 +279,7 @@
     function stop() {
       if (!destroyed) {
         enabled = false;
+        localStorage.setItem(snowStorageKey, "false");
         updateAnimationState();
       }
     }
